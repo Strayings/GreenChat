@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-green-chat"
+version = "0.1.0"
+dependencies = []
+authors = [
+    { name = "huber" },
+]
+description = "An Endstone plugin that colors >-prefixed chat messages green."
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["endstone", "plugin", "chat", "color"]
+
+[project.urls]
+Homepage = "https://endstone.dev"
+
+[project.entry-points."endstone"]
+green-chat = "endstone_green_chat:GreenChatPlugin"
